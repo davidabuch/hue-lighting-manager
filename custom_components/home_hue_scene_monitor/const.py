@@ -9,6 +9,10 @@ PLATFORMS = ["sensor"]
 UPDATE_INTERVAL = timedelta(seconds=2)
 
 MANAGED_ZONES = {
+    "christmas_tree": {
+        "name": "Christmas Tree",
+        "group_id": "e6ddcc11-fceb-4325-97cd-2b7edf27f6c4",
+    },
     "main_area": {
         "name": "Main Area",
         "group_id": "17ab93f4-24f5-4d8c-bbf1-ad0d5006b258",
